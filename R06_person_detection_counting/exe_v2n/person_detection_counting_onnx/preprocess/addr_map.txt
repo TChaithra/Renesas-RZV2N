@@ -1,0 +1,12 @@
+data_in 0 e1000
+data e1000 21fc00
+data_out 300c00 12c000
+work 42cc00 80
+weight 42cc80 80
+drp_config 42cd00 13d790
+aimac_param_cmd 56a4c0 20
+aimac_param_desc 56a500 20
+aimac_cmd 56a540 1c0
+aimac_desc 56a700 70
+drp_param 56a780 120
+drp_desc 56a900 150
