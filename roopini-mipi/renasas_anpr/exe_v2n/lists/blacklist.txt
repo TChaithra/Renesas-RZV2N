@@ -1,0 +1,1 @@
+# One normalized plate per line, for example: KA01AB1234

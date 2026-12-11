@@ -1,0 +1,6 @@
+src/build/
+tests/build/
+tools/__pycache__/
+outputs/
+wrong_way_alerts/
+exe_v2n/wrong_way_detection

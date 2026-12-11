@@ -1,0 +1,5 @@
+src/build/
+tests/build/
+outputs/
+anpr_alerts/
+*.log

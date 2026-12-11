@@ -1,0 +1,6 @@
+src/build/
+tests/build/
+tools/__pycache__/
+outputs/
+fall_alerts/
+exe_v2n/fall_detection

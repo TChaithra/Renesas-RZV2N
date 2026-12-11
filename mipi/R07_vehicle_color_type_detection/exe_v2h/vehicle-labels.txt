@@ -1,0 +1,11 @@
+ambulance
+auto
+bike
+bus
+car
+motorcycle
+tempo
+tractor
+traveller
+truck
+van

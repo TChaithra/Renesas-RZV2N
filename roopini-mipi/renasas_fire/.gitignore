@@ -1,0 +1,6 @@
+src/build/
+tests/build/
+tools/__pycache__/
+outputs/
+fire_alerts/
+exe_v2n/fire_smoke_detection

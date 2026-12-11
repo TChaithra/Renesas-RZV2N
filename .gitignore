@@ -1,0 +1,6 @@
+# Build output
+src/build/
+**/src/build/
+board_files/
+build_logs/
+__pycache__/
